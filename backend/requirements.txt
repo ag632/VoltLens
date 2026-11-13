@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+pymongo[srv]
+mongomock
+python-dotenv
+httpx
+PyJWT
+bcrypt
+pydantic[email]
+google-auth
+requests
+numpy
+pandas
+joblib
+# IMPORTANT: use the SAME scikit-learn version that trained the model in Colab.
+# Colab prints it in Step 12. Example:  scikit-learn==1.6.1
+scikit-learn==1.6.1
